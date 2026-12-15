@@ -56,3 +56,24 @@
   color: #8A8F95;
   font-size: 12px;
 }
+
+@keyframes fadeInOut {
+  0%   { opacity: 0; transform: translateY(8px); }
+  10%  { opacity: 1; transform: translateY(0); }
+  80%  { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-4px); }
+}
+
+.infoAlertSucced {
+  border: 1px solid oklch(56% .26 288);
+  background-color: oklch(56% .26 288);
+  color: #FFF;
+  border-radius: 8px;
+  animation: fadeInOut 3s ease forwards;
+  padding: 21px;
+  margin-bottom: 12px;
+
+  p {
+    margin: 0;
+  }
+}
